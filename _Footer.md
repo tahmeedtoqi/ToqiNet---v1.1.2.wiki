@@ -1,0 +1,1 @@
+**## The Toqi Net use only for research and open source contribution , its highly reccomended to not plagarized the model **
