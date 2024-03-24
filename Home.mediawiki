@@ -49,9 +49,7 @@
 > print(f"Validation Accuracy: {accuracy}")
 
 
-> John Doe (@johndoe)
-> Jane Smith (@janesmith)
-> Michael Johnson (@michaelj)
+
 > License:
 > ToqiNet is licensed under the MIT License. See the LICENSE file for details.
 
